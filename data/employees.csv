@@ -1,0 +1,7 @@
+employee_id,name,role,branch,email
+EMP-001,Maya Chen,Store Manager,Phnom Penh,maya.chen@roawarp.example
+EMP-002,Dara Sok,Sales Advisor,Phnom Penh,dara.sok@roawarp.example
+EMP-003,Lina Park,Sales Advisor,Siem Reap,lina.park@roawarp.example
+EMP-004,Arun Patel,Repair Technician,Phnom Penh,arun.patel@roawarp.example
+EMP-005,Sofia Reyes,Inventory Specialist,Central Warehouse,sofia.reyes@roawarp.example
+EMP-006,Noah Williams,Customer Support,Online,noah.williams@roawarp.example

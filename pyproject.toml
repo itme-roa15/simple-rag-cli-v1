@@ -1,0 +1,28 @@
+[project]
+name = "simple-rag-v3"
+version = "0.1.0"
+description = "A classroom-friendly Roa Warp Inventory RAG demo using Ollama and Qdrant"
+readme = "README.md"
+authors = [
+    { name = "itme-roa15", email = "roachamreun15@proton.me" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain-core>=1.0.0",
+    "langchain-ollama>=1.0.1",
+    "langchain-qdrant>=1.1.0",
+    "langchain-text-splitters>=1.0.0",
+    "pypdf>=6.1.1",
+    "python-dotenv>=1.1.1",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.4.2"]
+
+[project.scripts]
+laptop-rag = "simple_rag_v3.cli:main"
+laptop-rag-ingest = "simple_rag_v3.ingestion.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
